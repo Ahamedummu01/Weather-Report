@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins',sans-serif;
+}
+/* Navbar Section */
+
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border:1px solid black;
+    margin-top:20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: antiquewhite;
+}
+.Navbar__Part2{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+}
+.Navbar__Part2 h2{
+    border:1px solid black;
+    padding:10px 20px;
+    background-color:darkgray;
+    border-radius:20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.Navbar__Part2 h2:hover{
+    background-color: antiquewhite;
+    color: white;
+}
+
+/* Student all list */
+.allstudent{
+    text-align: center;
+}
+
+.studentlist{
+    border: 1px solid black;
+    border-radius: 10px;
+    margin:40px;
+    box-shadow: inset;
+    padding: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    align-items: center;
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+}
+.st-name-rollno{
+    padding-bottom: 20px;
+}
+.st-name-rollno p{
+    padding-bottom: 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+button{
+     margin-top: 20px;
+     padding: 10px 25px;
+     border: none;
+     border-radius: 5px;
+     background-color:goldenrod;
+     color: white;
+     cursor: pointer;
+     font-size: 16px;
+}
+
+/* favr section */
+.no-favr{
+    text-align: center;
+    padding: 50px;
+    font-size: 28px;
+}
+.remove{
+    background-color: red;
+}
+.Navbar__Part2 a{
+    text-decoration: none;
+}
+.btn__added{
+    background-color: burlywood;
+}
